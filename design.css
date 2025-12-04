@@ -1,0 +1,12 @@
+h1 {
+  text-align: center;
+  text-decoration: dotted;
+}
+h4 {
+  text-align: center;
+  font-weight: lighter;
+}
+span {
+  font-weight: 900;
+  text-decoration: underline;
+}
